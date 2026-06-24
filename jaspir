@@ -1,0 +1,18 @@
+<DOCTYPE HTML!>
+<html>
+<head>
+<title>JASFFER</title>
+<style> 
+ body {background-color:grey;}
+</style>
+</head>
+<body>
+<h1 style="color:white; font-size:40px; background-color: black; text-align:center">WEBPAGE HTML</h1>
+<form action="/action_page.php">FIRST NAME: <input type:"text" name:"fname"><br>
+<form action="/action_page.php">LAST NAME: <input type:"text" name:"fname"><br><br>
+<button type="submit">submit</button>
+<button type="reset">reset</button>
+</form>
+<img src="https://share.google/6y5juOXFZhHSkdBWm" alt="ARAYKOH">
+
+</body> 
